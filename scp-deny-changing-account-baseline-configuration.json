@@ -9,7 +9,6 @@
         "account:DisableRegion",
         "account:EnableRegion",
         "account:PutAlternateContact",
-        "account:PutChallengeQuestions",
         "account:PutContactInformation",
         "billing:PutContractInformation",
         "billing:UpdateBillingPreferences",
