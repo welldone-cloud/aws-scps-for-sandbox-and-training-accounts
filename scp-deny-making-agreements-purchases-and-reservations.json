@@ -13,6 +13,7 @@
         "backup:PutBackupVaultLockConfiguration",
         "bedrock:CreateFoundationModelAgreement",
         "bedrock:CreateProvisionedModelThroughput",
+        "bedrock:PutFoundationModelEntitlement",
         "cloudfront:CreateAnycastIpList",
         "cloudfront:CreateSavingsPlan",
         "devicefarm:PurchaseOffering",
