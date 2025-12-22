@@ -17,10 +17,10 @@ if __name__ == "__main__":
     policy_editor_js_response = policy_editor_js_response.removeprefix(AWS_POLICY_EDITOR_JS_CONFIG_PREFIX)
 
     policy_data = json.loads(policy_editor_js_response)
-    all_iam_actions = []
+    all_iam_actions = set()
     for service in policy_data["serviceMap"]:
         for action in policy_data["serviceMap"][service]["Actions"]:
-            all_iam_actions.append("{}:{}".format(policy_data["serviceMap"][service]["StringPrefix"], action))
+            all_iam_actions.add("{}:{}".format(policy_data["serviceMap"][service]["StringPrefix"], action))
 
     timestamp = datetime.datetime.now(datetime.timezone.utc).strftime(TIMESTAMP_FORMAT)
     result_file = "aws_iam_actions_{}.txt".format(timestamp)
